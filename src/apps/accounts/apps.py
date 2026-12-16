@@ -1,3 +1,4 @@
+#initial app in here
 from django.apps import AppConfig
 
 
